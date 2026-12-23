@@ -16,4 +16,4 @@ Trước khi chạy chương trình, cần cài đặt các công cụ sau:
 Tải source code từ GitHub về máy:
 
 ```bash
-git clone <https://github.com/manhld160897/ASPNET-DK24TTC5-leducmanh-LaptopStore>
+git clone <https://github.com/tanln271002/ASPNET-DT24TTK5-LENGOCTAN-WEBLAPTOP.git>
