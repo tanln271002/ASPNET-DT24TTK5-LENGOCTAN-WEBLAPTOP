@@ -140,7 +140,7 @@ Lưu chi tiết sản phẩm trong đơn hàng:
 ## Cấu trúc thư mục repository
 
 ```text
-ASP.NET-DK24TTC5-leducmanh-LaptopStore/
+ASP.NET-DT24TTK5-LENGOCTAN-WEBLAPTOP/
 ├── README.md
 ├── .gitignore
 ├── setup/
