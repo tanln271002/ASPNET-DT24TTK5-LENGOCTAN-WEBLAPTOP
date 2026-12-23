@@ -1,0 +1,223 @@
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\appsettings.Development.json
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\appsettings.json
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\LaptopStore.staticwebassets.runtime.json
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\LaptopStore.staticwebassets.endpoints.json
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\LaptopStore.exe
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\LaptopStore.deps.json
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\LaptopStore.runtimeconfig.json
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\LaptopStore.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\LaptopStore.pdb
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.GeneratedMSBuildEditorConfig.editorconfig
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.AssemblyInfoInputs.cache
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.AssemblyInfo.cs
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.csproj.CoreCompileInputs.cache
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.MvcApplicationPartsAssemblyInfo.cache
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.RazorAssemblyInfo.cache
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.RazorAssemblyInfo.cs
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\scopedcss\bundle\LaptopStore.styles.css
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\scopedcss\projectbundle\LaptopStore.bundle.scp.css
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\staticwebassets.build.json
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\staticwebassets.development.json
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\refint\LaptopStore.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.pdb
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.genruntimeconfig.cache
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\ref\LaptopStore.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Humanizer.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.csproj.AssemblyReference.cache
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopSt.B990EE9C.Up2Date
+D:\FL\project_DM\LaptopStore\LaptopStore\obj\Debug\net8.0\LaptopStore.sourcelink.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\appsettings.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\LaptopStore.staticwebassets.runtime.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\LaptopStore.staticwebassets.endpoints.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\LaptopStore.exe
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\LaptopStore.deps.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\LaptopStore.runtimeconfig.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\LaptopStore.runtimeconfig.dev.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\LaptopStore.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\LaptopStore.pdb
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.csproj.AssemblyReference.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\HotReload\browser-tools-key.public.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\HotReload\browser-tools-key.private.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.AssemblyInfoInputs.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.AssemblyInfo.cs
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.RazorAssemblyInfo.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.RazorAssemblyInfo.cs
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\scopedcss\scopedcss.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\scopedcss\bundle\LaptopStore.styles.css
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\scopedcss\projectbundle\LaptopStore.bundle.scp.css
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopSt.B990EE9C.Up2Date
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\refint\LaptopStore.dll
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.pdb
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\LaptopStore.genruntimeconfig.cache
+C:\Users\Hi\Downloads\ASPNET-DK24TTC5-leducmanh-LaptopStore-main\src\LaptopStore\obj\Debug\net8.0\ref\LaptopStore.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\appsettings.Development.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\appsettings.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\LaptopStore.staticwebassets.endpoints.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\LaptopStore.staticwebassets.runtime.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\LaptopStore.exe
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\LaptopStore.deps.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\LaptopStore.runtimeconfig.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\LaptopStore.runtimeconfig.dev.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\LaptopStore.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\LaptopStore.pdb
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Humanizer.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.csproj.AssemblyReference.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\HotReload\browser-tools-key.public.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\HotReload\browser-tools-key.private.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.GeneratedMSBuildEditorConfig.editorconfig
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.AssemblyInfoInputs.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.AssemblyInfo.cs
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.csproj.CoreCompileInputs.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.MvcApplicationPartsAssemblyInfo.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.RazorAssemblyInfo.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.RazorAssemblyInfo.cs
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\jsmodules\jsmodules.build.manifest.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\scopedcss\scopedcss.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\scopedcss\bundle\LaptopStore.styles.css
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\scopedcss\projectbundle\LaptopStore.bundle.scp.css
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\staticwebassets.build.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\staticwebassets.development.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\swae.build.ex.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopSt.B990EE9C.Up2Date
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\refint\LaptopStore.dll
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.pdb
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\LaptopStore.genruntimeconfig.cache
+D:\THANG 12\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\src\LaptopStore\obj\Debug\net8.0\ref\LaptopStore.dll

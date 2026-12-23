@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7168D67-F7EB-4DDF-8396-90C6C7A41605}|LaptopStore\\LaptopStore.csproj|d:\\thang 12\\aspnet-dk24ttc5-lengoctan-laptopstore\\src\\laptopstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7168D67-F7EB-4DDF-8396-90C6C7A41605}|LaptopStore\\LaptopStore.csproj|solutionrelative:laptopstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7168D67-F7EB-4DDF-8396-90C6C7A41605}|LaptopStore\\LaptopStore.csproj|d:\\thang 12\\aspnet-dk24ttc5-lengoctan-laptopstore\\src\\laptopstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7168D67-F7EB-4DDF-8396-90C6C7A41605}|LaptopStore\\LaptopStore.csproj|solutionrelative:laptopstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7168D67-F7EB-4DDF-8396-90C6C7A41605}|LaptopStore\\LaptopStore.csproj|d:\\thang 12\\aspnet-dk24ttc5-lengoctan-laptopstore\\src\\laptopstore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7168D67-F7EB-4DDF-8396-90C6C7A41605}|LaptopStore\\LaptopStore.csproj|solutionrelative:laptopstore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7168D67-F7EB-4DDF-8396-90C6C7A41605}|LaptopStore\\LaptopStore.csproj|d:\\thang 12\\aspnet-dk24ttc5-lengoctan-laptopstore\\src\\laptopstore\\laptopstore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D7168D67-F7EB-4DDF-8396-90C6C7A41605}|LaptopStore\\LaptopStore.csproj|solutionrelative:laptopstore\\laptopstore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\LaptopStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LaptopStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\LaptopStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LaptopStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAYwKEAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T11:17:48.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\LaptopStore\\Program.cs",
+              "RelativeDocumentMoniker": "LaptopStore\\Program.cs",
+              "ToolTip": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\LaptopStore\\Program.cs",
+              "RelativeToolTip": "LaptopStore\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T09:24:51.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\LaptopStore\\appsettings.json",
+              "RelativeDocumentMoniker": "LaptopStore\\appsettings.json",
+              "ToolTip": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\LaptopStore\\appsettings.json",
+              "RelativeToolTip": "LaptopStore\\appsettings.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAIAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-11T14:55:29.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LaptopStore.csproj",
+              "DocumentMoniker": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\LaptopStore\\LaptopStore.csproj",
+              "RelativeDocumentMoniker": "LaptopStore\\LaptopStore.csproj",
+              "ToolTip": "D:\\THANG 12\\ASPNET-DK24TTC5-LENGOCTAN-LaptopStore\\src\\LaptopStore\\LaptopStore.csproj",
+              "RelativeToolTip": "LaptopStore\\LaptopStore.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-11T14:55:13.017Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
